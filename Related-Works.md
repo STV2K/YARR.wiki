@@ -4,7 +4,7 @@ This page collects related works on text detecting and recognition tasks. If you
 
 # Survey
 ### Text Detection and Recognition in Imagery: A Survey
-[IEEE Trans. PAMI](http://ieeexplore.ieee.org/document/6945320/)
+[IEEE Trans. PAMI](http://ieeexplore.ieee.org/document/6945320/)  
 *Nov 3, 2014* - Qixiang Ye, David Doermann  
 
 # Detection
@@ -27,7 +27,7 @@ CRNN
 
 # End-to-end
 ### An End-to-End Trainable Neural Network for Image-based Sequence Recognition and Its Application to Scene Text Recognition
-[IEEE Trans. PAMI](http://ieeexplore.ieee.org/document/7801919/) [arXiv:1507.05717](http://arxiv.org/abs/1507.05717)
+[IEEE Trans. PAMI](http://ieeexplore.ieee.org/document/7801919/) [arXiv:1507.05717](http://arxiv.org/abs/1507.05717)  
 *Jul 21, 2015* - Baoguang Shi, Xiang Bai, Cong Yao
 FOTS  
 
