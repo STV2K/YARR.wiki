@@ -21,6 +21,7 @@ CornerLocalRegionSeg
 PixelLink  
 SegLink  
 CTD  
+CTPN  
 
 # Recognition
 CRNN  
