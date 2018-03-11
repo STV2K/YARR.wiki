@@ -2,7 +2,8 @@
 
 This page collects information about researchers who had made great efforts and provided inspiring insights as far as we concern. If you think there's anyone else you'd like to mention with honour, feel free to leave an [issue](https://github.com/ST2K/YARR/issues).  
 ##[VGG Group, Univ of Oxford](http://www.robots.ox.ac.uk/~vgg/)
-### Deep Learning for Text Spotting
+### Related Works 
+Deep Learning for Text Spotting
 
 ## [Xiang Bai, Prof at HUST](http://mclab.eic.hust.edu.cn/~xbai/)
 ### Related Works 
