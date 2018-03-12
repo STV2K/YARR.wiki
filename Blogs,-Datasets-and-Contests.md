@@ -1,4 +1,7 @@
 # Blogs
+[文字检测与识别资源_PeaceInMind](http://blog.csdn.net/peaceinmind/article/details/51387367) Collection of papers, links and so on on text detecting and recognition.  
+[Xuebo Liu's HP](http://lufo.me/) Member of SenseTime Inc.  
+[Shaohui Ruan's HP](http://slade-ruan.me) Member of DLVCLab, SJTU. Their work TDN_SJTU reached `84.2% H-mean` on ICDAR15 Localization Task but is not published yet. GitHub [here](https://github.com/eragonruan).  
 
 # Contests with Datasets
 ICDAR13  
