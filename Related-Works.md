@@ -15,9 +15,15 @@ R2CNN
 EAST  
 Arbitrary-Oriented Scene Text Detection via Rotation Proposals  
 RPN  
-DMPN  
-FusedTextSeg  
-CornerLocalRegionSeg  
+### Deep Matching Prior Network: Toward Tighter Multi-oriented Text Detection  
+[arXiv:1703.01425](http://arxiv.org/abs/1703.01425)  
+*Mar 4,2017* - Yuliang Liu, Lianwen Jin  
+### Fused Text Segmentation Networks for Multi-oriented Scene Text Detection  
+[arXiv:1709.03272](http://arxiv.org/abs/1709.03272)  
+*Dec 25,2017* - Yuchen Dai, Zheng Huang, Yuting Gao, Youxuan Xu, Kai Chen, Jie Guo, Weidong Qiu  
+### Multi-Oriented Scene Text Detection via Corner Localization and Region Segmentation  
+[arXiv:1802.08948](http://arxiv.org/abs/1802.08948)  
+*Feb 27,2018* - Pengyuan Lyu, Cong Yao, Wenhao Wu, Shuicheng Yan, Xiang Bai  
 PixelLink  
 SegLink  
 CTD  
@@ -41,5 +47,7 @@ YOLO
 YOLO9000  
 YOLOv2  
 SSD  
-DSSD  
+### DSSD : Deconvolutional Single Shot Detector
+[arXiv:1701.06659](http://arxiv.org/abs/1701.06659)  
+*Jan 23, 2017* - Cheng-Yang Fu, Wei Liu, Ananth Ranga, Ambrish Tyagi, Alexander C. Berg  
 
