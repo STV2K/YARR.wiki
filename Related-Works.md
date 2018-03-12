@@ -10,8 +10,8 @@ This page collects related works on text detecting and recognition tasks. If you
 # Detection
 DeepFeatures  
 ### Deep Features for Text Spotting
-ECCV 2014 [paper](https://www.robots.ox.ac.uk/~vgg/publications/2014/Jaderberg14/jaderberg14.pdf)
-TBPP   
+ECCV 2014 [paper](https://www.robots.ox.ac.uk/~vgg/publications/2014/Jaderberg14/jaderberg14.pdf)  
+TBPP  
 RPN  
 
 ### TextBoxes: A Fast Text Detector with a Single Deep Neural Network  
@@ -62,7 +62,7 @@ CVPR 2014
 *Jan 1, 2016* - Ross Girshick, Jeff Donahue, Trevor Darrell and Jitendra Malik  
 ### Spatial pyramid pooling in deep convolutional networks for visual recognition
 ECCV 2014 [arXiv:1406.4729](http://arxiv.org/abs/1406.4729) [Code](https://github.com/ShaoqingRen/SPP_net)  
-*Jun 18, 2016 * - Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun  
+*Jun 18, 2016* - Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun  
 ### Fast R-CNN  
 ICCV 2015 [arXiv:1504.08083](http://arxiv.org/abs/1504.08083) [Code](https://github.com/rbgirshick/fast-rcnn)  
 *Sep 27, 2015* - Ross Girshick  
