@@ -1,6 +1,7 @@
 > !!!PAGE UNDER CONSTRUCTION!!!
 
 This page collects information about researchers who had made great efforts and provided inspiring insights as far as we concern. If you think there's anyone else you'd like to mention with honour, feel free to leave an [issue](https://github.com/ST2K/YARR/issues).  
+# Text Detection and Recognition
 ## [VGG Group, Univ of Oxford](http://www.robots.ox.ac.uk/~vgg/)
 ### Related Works 
 Deep Learning for Text Spotting
@@ -12,7 +13,9 @@ TextBoxes++
 SegLink  
 ### Speeches and Keynotes
 
-## [Weilin Huang, Chief Scientist at Malong Technologies](http://whuang.org/)
+
+
+## [Weilin Huang, Scientist at Malong Technologies](http://whuang.org/)
 ### Related Works 
 Single Shot Text Detector with Regional Attention
 
@@ -23,5 +26,18 @@ CTD
 
 ## [Shuangpin Huang, Prof at USTC](http://www.hcii-lab.net/staff/huangshuangping.htm)
 HoText *To Appear*
+
+# Object Detection
+## [Ross B. Girshick, Scientist at FAIR](http://www.rossgirshick.info/)
+### Related Works 
+R-CNN
+Fast-RCNN
+Faster-RCNN 
+### Tech Reports  
+See [rbg's homepage](http://www.rossgirshick.info/).
+## [Kaiming He, FAIR](http://kaiminghe.com/)
+### Related Works  
+R-FCN  
+
 
 (More to appear)
