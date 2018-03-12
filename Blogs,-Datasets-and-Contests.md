@@ -11,4 +11,4 @@ RCTW17
 # Datasets
 MSRA-TD500  
 STV2k  
-Tsinghua CTW (*To Appear*)  
+Tsinghua CTW [arXiv:1803.00085](https://arxiv.org/abs/1803.00085) [dataset(*To release*)](https://ctwdataset.github.io/)    
