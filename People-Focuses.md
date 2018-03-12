@@ -30,10 +30,10 @@ HoText *To Appear*
 # Object Detection
 ## [Ross B. Girshick, Scientist at FAIR](http://www.rossgirshick.info/)
 ### Related Works 
-R-CNN
-Fast-RCNN
-Faster-RCNN 
-Training Region-based Object Detectors with Online Hard Example Mining *Ref by FOTS*  
+R-CNN  
+Fast-RCNN  
+Faster-RCNN   
+Training Region-based Object Detectors with Online Hard Example Mining *Referred by FOTS*  
 ### Tech Reports  
 See [rbg's homepage](http://www.rossgirshick.info/).
 ## [Kaiming He, FAIR](http://kaiminghe.com/)
