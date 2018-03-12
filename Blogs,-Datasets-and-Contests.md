@@ -1,3 +1,4 @@
+> !!!PAGE UNDER CONSTRUCTION!!!  
 # Blogs
 [文字检测与识别资源_PeaceInMind](http://blog.csdn.net/peaceinmind/article/details/51387367) Collection of papers, links and so on on text detecting and recognition.  
 [Xuebo Liu's HP](http://lufo.me/) Member of SenseTime Inc.  
