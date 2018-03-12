@@ -14,31 +14,31 @@ RPN
 
 ### TextBoxes: A Fast Text Detector with a Single Deep Neural Network  
 [arXiv:1611.06779](http://arxiv.org/abs/1611.06779)  
-*Nov 21,2016* - Minghui Liao, Baoguang Shi, Xiang Bai, Xinggang Wang, Wenyu Liu  
+*Nov 21, 2016* - Minghui Liao, Baoguang Shi, Xiang Bai, Xinggang Wang, Wenyu Liu  
 ### Deep Matching Prior Network: Toward Tighter Multi-oriented Text Detection  
 [arXiv:1703.01425](http://arxiv.org/abs/1703.01425)  
-*Mar 4,2017* - Yuliang Liu, Lianwen Jin  
+*Mar 4, 2017* - Yuliang Liu, Lianwen Jin  
 ### Arbitrary-Oriented Scene Text Detection via Rotation Proposals  
 [arXiv:1703.01086](http://arxiv.org/abs/1703.01086)  
-*Mar 25,2017* - Jianqi Ma, Weiyuan Shao, Hao Ye, Li Wang, Hong Wang, Yingbin Zheng, Xiangyang Xue  
+*Mar 25, 2017* - Jianqi Ma, Weiyuan Shao, Hao Ye, Li Wang, Hong Wang, Yingbin Zheng, Xiangyang Xue  
 ### R2CNN: Rotational Region CNN for Orientation Robust Scene Text Detection  
 [arXiv:1706.09579](http://arxic.org/abs/1706.09579)  
-*June 30,2017* - Yingying Jiang, Xiangyu Zhu, Xiaobing Wang, Shuli Yang, Wei Li, Hua Wang, Pei Fu and Zhenbo Luo  
+*June 30, 2017* - Yingying Jiang, Xiangyu Zhu, Xiaobing Wang, Shuli Yang, Wei Li, Hua Wang, Pei Fu and Zhenbo Luo  
 ### EAST: An Efficient and Accurate Scene Text Detector
 [arXiv:1704.03155](http://arxic.org/abs/1704.03155)  
-*Jul 10,2017* - Xinyu Zhou, Cong Yao, He Wen, Yuzhi Wang, Shuchang Zhou, Weiran He, and Jiajun Liang  
+*Jul 10, 2017* - Xinyu Zhou, Cong Yao, He Wen, Yuzhi Wang, Shuchang Zhou, Weiran He, and Jiajun Liang  
 ### Detecting Curve Text in the Wild: New Dataset and New Solution  
 [arXiv:1712.02170](http://arxiv.org/abs/1712.02170)  
-*Dec 6,2017* - Yuliang Liu, Lianwen Jin, Shuaitao Zhang, Sheng Zhang  
+*Dec 6, 2017* - Yuliang Liu, Lianwen Jin, Shuaitao Zhang, Sheng Zhang  
 ### Fused Text Segmentation Networks for Multi-oriented Scene Text Detection  
 [arXiv:1709.03272](http://arxiv.org/abs/1709.03272)  
-*Dec 25,2017* - Yuchen Dai, Zheng Huang, Yuting Gao, Youxuan Xu, Kai Chen, Jie Guo, Weidong Qiu  
+*Dec 25, 2017* - Yuchen Dai, Zheng Huang, Yuting Gao, Youxuan Xu, Kai Chen, Jie Guo, Weidong Qiu  
 ### TextBoxes++: A Single-Shot Oriented Scene Text Detector  
 [arXiv:1801.02765](http://arxiv.org/abs/1801.02765)  
-*Jan 9,2018* - Minghui Liao, Baoguang Shi, Xiang Bai  
+*Jan 9, 2018* - Minghui Liao, Baoguang Shi, Xiang Bai  
 ### Multi-Oriented Scene Text Detection via Corner Localization and Region Segmentation  
 [arXiv:1802.08948](http://arxiv.org/abs/1802.08948)  
-*Feb 27,2018* - Pengyuan Lyu, Cong Yao, Wenhao Wu, Shuicheng Yan, Xiang Bai  
+*Feb 27, 2018* - Pengyuan Lyu, Cong Yao, Wenhao Wu, Shuicheng Yan, Xiang Bai  
 PixelLink  
 SegLink  
 CTPN  
