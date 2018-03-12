@@ -53,10 +53,23 @@ CRNN
 FOTS  
 
 # Object Detection
-R-CNN  
-Fast R-CNN  
-Faster R-CNN  
-Mask R-CNN  
+### Rich feature hierarchies for accurate object detection and semantic segmentation  
+CVPR 2014  
+### Region-based convolutional networks for accurate object detection and segmentation  
+[IEEE Trans. PAMI](http://ieeexplore.ieee.org/document/7112511/)  
+*Jan 1, 2016* - Ross Girshick, Jeff Donahue, Trevor Darrell and Jitendra Malik  
+### Spatial pyramid pooling in deep convolutional networks for visual recognition
+ECCV 2014 [arXiv:1406.4729](http://arxiv.org/abs/1406.4729) [Code](https://github.com/ShaoqingRen/SPP_net)  
+*Jun 18, 2016 * - Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun  
+### Fast R-CNN  
+ICCV 2015 [arXiv:1504.08083](http://arxiv.org/abs/1504.08083) [Code](https://github.com/rbgirshick/fast-rcnn)  
+*Sep 27, 2015* - Ross Girshick  
+### Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks
+[NIPS 2015](http://papers.nips.cc/paper/5638-faster-r-cnn-towards-real-time-object-detection-with-region-proposal-networks.pdf) [arXiv:1506.01497](http://arxiv.org/abs/1506.01497) [Code-Matlab](https://github.com/shaoqingren/faster_rcnn) [Code-Python](https://github.com/rbgirshick/py-faster-rcnn)  
+*Jun 4, 2015* - Shaoqing Ren, Kaiming He, Ross Girshick, and Jian Sun  
+### Mask R-CNN  
+[ICCV 2017 oral](http://kaiminghe.com/iccv17maskrcnn/maskrcnn_iccv2017_oral_kaiminghe.pdf) [arXiv:1703.06870](https://arxiv.org/abs/1703.06870) [Code/Model](https://github.com/facebookresearch/Detectron)  
+*Mar 20, 2017* - Kaiming He, Georgia Gkioxari, Piotr Dollár, and Ross Girshick  
 YOLO  
 YOLO9000  
 YOLOv2  
