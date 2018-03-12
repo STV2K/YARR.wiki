@@ -8,7 +8,7 @@
 ICDAR13  
 ICDAR15  
 RCTW17  
-
+[TRAIT16](https://www.nist.gov/programs-projects/text-recognition-algorithm-independent-evaluation-trait-2016)  
 # Datasets
 MSRA-TD500  
 STV2k  
