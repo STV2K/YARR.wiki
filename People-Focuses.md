@@ -39,6 +39,7 @@ See [rbg's homepage](http://www.rossgirshick.info/).
 ## [Kaiming He, FAIR](http://kaiminghe.com/)
 ### Related Works  
 R-FCN  
-
+SPPNET  
+Mask R-CNN  
 
 (More to appear)
