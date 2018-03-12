@@ -9,6 +9,8 @@ This page collects related works on text detecting and recognition tasks. If you
 
 # Detection
 DeepFeatures  
+### Deep Features for Text Spotting
+ECCV 2014 [paper](https://www.robots.ox.ac.uk/~vgg/publications/2014/Jaderberg14/jaderberg14.pdf)
 TBPP   
 RPN  
 
