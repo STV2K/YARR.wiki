@@ -33,6 +33,7 @@ HoText *To Appear*
 R-CNN
 Fast-RCNN
 Faster-RCNN 
+Training Region-based Object Detectors with Online Hard Example Mining *Ref by FOTS*  
 ### Tech Reports  
 See [rbg's homepage](http://www.rossgirshick.info/).
 ## [Kaiming He, FAIR](http://kaiminghe.com/)
