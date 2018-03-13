@@ -14,6 +14,9 @@ ECCV 2014 [paper](https://www.robots.ox.ac.uk/~vgg/publications/2014/Jaderberg14
 ### Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks  
 [arXiv:1506.01497](http://arxiv.org/abs/1506.01497)  
 *Jun 4,2015* - Shaoqing Ren, Kaiming He, Ross Girshick, Jian Sun  
+### Detecting Text in Natural Image with Connectionist Text Proposal Network  
+[arXiv:1609.03605](http://arxiv.org/abs/1609.03605)  
+*Sep 12,2016* - Zhi Tian, Weilin Huang, Tong He, Pan He, Yu Qiao  
 ### TextBoxes: A Fast Text Detector with a Single Deep Neural Network  
 [arXiv:1611.06779](http://arxiv.org/abs/1611.06779)  
 *Nov 21, 2016* - Minghui Liao, Baoguang Shi, Xiang Bai, Xinggang Wang, Wenyu Liu  
