@@ -8,18 +8,21 @@ This page collects related works on text detecting and recognition tasks. If you
 *Nov 3, 2014* - Qixiang Ye, David Doermann  
 
 # Detection
-DeepFeatures  
+  
 ### Deep Features for Text Spotting
-ECCV 2014 [paper](https://www.robots.ox.ac.uk/~vgg/publications/2014/Jaderberg14/jaderberg14.pdf)  
-TBPP  
-RPN  
-
+ECCV 2014 [paper](https://www.robots.ox.ac.uk/~vgg/publications/2014/Jaderberg14/jaderberg14.pdf)   
+### Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks  
+[arXiv:1506.01497](http://arxiv.org/abs/1506.01497)  
+*Jun 4,2015* - Shaoqing Ren, Kaiming He, Ross Girshick, Jian Sun  
 ### TextBoxes: A Fast Text Detector with a Single Deep Neural Network  
 [arXiv:1611.06779](http://arxiv.org/abs/1611.06779)  
 *Nov 21, 2016* - Minghui Liao, Baoguang Shi, Xiang Bai, Xinggang Wang, Wenyu Liu  
 ### Deep Matching Prior Network: Toward Tighter Multi-oriented Text Detection  
 [arXiv:1703.01425](http://arxiv.org/abs/1703.01425)  
 *Mar 4, 2017* - Yuliang Liu, Lianwen Jin  
+### Detecting Oriented Text in Natural Images by Linking Segments  
+[arXiv:1703.06520](http://arxiv.org/abs/1703.06520)  
+*Mar 9, 2017* - Baoguang Shi, Xiang Bai, Serge Belongie  
 ### Arbitrary-Oriented Scene Text Detection via Rotation Proposals  
 [arXiv:1703.01086](http://arxiv.org/abs/1703.01086)  
 *Mar 25, 2017* - Jianqi Ma, Weiyuan Shao, Hao Ye, Li Wang, Hong Wang, Yingbin Zheng, Xiangyang Xue  
@@ -35,14 +38,15 @@ RPN
 ### Fused Text Segmentation Networks for Multi-oriented Scene Text Detection  
 [arXiv:1709.03272](http://arxiv.org/abs/1709.03272)  
 *Dec 25, 2017* - Yuchen Dai, Zheng Huang, Yuting Gao, Youxuan Xu, Kai Chen, Jie Guo, Weidong Qiu  
+### PixelLink: Detecting Scene Text via Instance Segmentation  
+AAAI-2018 [arXiv:1801.01315](http://arxiv.org/abs/1801.01315)  
+*Jan 4, 2018* - Dan Deng, Haifeng Liu, Xuelong Li, Deng Cai  
 ### TextBoxes++: A Single-Shot Oriented Scene Text Detector  
 [arXiv:1801.02765](http://arxiv.org/abs/1801.02765)  
 *Jan 9, 2018* - Minghui Liao, Baoguang Shi, Xiang Bai  
 ### Multi-Oriented Scene Text Detection via Corner Localization and Region Segmentation  
 [arXiv:1802.08948](http://arxiv.org/abs/1802.08948)  
 *Feb 27, 2018* - Pengyuan Lyu, Cong Yao, Wenhao Wu, Shuicheng Yan, Xiang Bai  
-PixelLink  
-SegLink  
 CTPN  
 
 # Recognition
