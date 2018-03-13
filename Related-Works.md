@@ -26,6 +26,12 @@ ECCV 2016 [arXiv:1609.03605](http://arxiv.org/abs/1609.03605)
 ### Detecting Oriented Text in Natural Images by Linking Segments  
 [arXiv:1703.06520](http://arxiv.org/abs/1703.06520)  
 *Mar 9, 2017* - Baoguang Shi, Xiang Bai, Serge Belongie  
+### DropRegion Training of Inception Font Network for High-Performance Chinese Font Recognition  
+[arXiv:1703.05870](http://arxiv.org/abs/1703.05870)  
+*Mar 17, 2017* - Shuangping Huangm Zhuoyao Zhong, Lianwen Jin, Shuye Zhang, Haobin Wang  
+### Deep Direct Regression for Multi-Oriented Scene Text Detection  
+[arXiv:1703.08289](http://arxiv.org/abs/1703.08289)  
+*Mar 24, 2017* - Wenhao He, Xu-Yao Zhang, Fei Yin, Cheng-Lin Liu  
 ### Arbitrary-Oriented Scene Text Detection via Rotation Proposals  
 [arXiv:1703.01086](http://arxiv.org/abs/1703.01086)  
 *Mar 25, 2017* - Jianqi Ma, Weiyuan Shao, Hao Ye, Li Wang, Hong Wang, Yingbin Zheng, Xiangyang Xue  
@@ -35,6 +41,9 @@ ECCV 2016 [arXiv:1609.03605](http://arxiv.org/abs/1609.03605)
 ### EAST: An Efficient and Accurate Scene Text Detector
 [arXiv:1704.03155](http://arxic.org/abs/1704.03155)  
 *Jul 10, 2017* - Xinyu Zhou, Cong Yao, He Wen, Yuzhi Wang, Shuchang Zhou, Weiran He, and Jiajun Liang  
+### ArbiText: Arbitrary-Oriented Text Detection in Unconstrained Scene  
+[arXiv:1711.11249](http://arxiv.org/abs/1711.11249)  
+*Nov 30,2017* - Daitao Xing, Zichen Li, Xin Chen, Yi Fang  
 ### Detecting Curve Text in the Wild: New Dataset and New Solution  
 [arXiv:1712.02170](http://arxiv.org/abs/1712.02170)  
 *Dec 6, 2017* - Yuliang Liu, Lianwen Jin, Shuaitao Zhang, Sheng Zhang  
@@ -50,7 +59,6 @@ AAAI-2018 [arXiv:1801.01315](http://arxiv.org/abs/1801.01315)
 ### Multi-Oriented Scene Text Detection via Corner Localization and Region Segmentation  
 [arXiv:1802.08948](http://arxiv.org/abs/1802.08948)  
 *Feb 27, 2018* - Pengyuan Lyu, Cong Yao, Wenhao Wu, Shuicheng Yan, Xiang Bai  
-CTPN  
 
 # Recognition
 CRNN  
