@@ -36,10 +36,10 @@ ECCV 2016 [arXiv:1609.03605](http://arxiv.org/abs/1609.03605)
 [arXiv:1703.01086](http://arxiv.org/abs/1703.01086)  
 *Mar 25, 2017* - Jianqi Ma, Weiyuan Shao, Hao Ye, Li Wang, Hong Wang, Yingbin Zheng, Xiangyang Xue  
 ### R2CNN: Rotational Region CNN for Orientation Robust Scene Text Detection  
-[arXiv:1706.09579](http://arxic.org/abs/1706.09579)  
+[arXiv:1706.09579](http://arxiv.org/abs/1706.09579)  
 *June 30, 2017* - Yingying Jiang, Xiangyu Zhu, Xiaobing Wang, Shuli Yang, Wei Li, Hua Wang, Pei Fu and Zhenbo Luo  
 ### EAST: An Efficient and Accurate Scene Text Detector
-[arXiv:1704.03155](http://arxic.org/abs/1704.03155)  
+[arXiv:1704.03155](http://arxiv.org/abs/1704.03155)  
 *Jul 10, 2017* - Xinyu Zhou, Cong Yao, He Wen, Yuzhi Wang, Shuchang Zhou, Weiran He, and Jiajun Liang  
 ### ArbiText: Arbitrary-Oriented Text Detection in Unconstrained Scene  
 [arXiv:1711.11249](http://arxiv.org/abs/1711.11249)  
