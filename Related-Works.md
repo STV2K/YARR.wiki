@@ -49,7 +49,7 @@ ECCV 2016 [arXiv:1609.03605](http://arxiv.org/abs/1609.03605)
 *Jul 10, 2017* - Xinyu Zhou, Cong Yao, He Wen, Yuzhi Wang, Shuchang Zhou, Weiran He, and Jiajun Liang  
 ### ArbiText: Arbitrary-Oriented Text Detection in Unconstrained Scene  
 [arXiv:1711.11249](http://arxiv.org/abs/1711.11249)  
-*Nov 30,2017* - Daitao Xing, Zichen Li, Xin Chen, Yi Fang  
+*Nov 30, 2017* - Daitao Xing, Zichen Li, Xin Chen, Yi Fang  
 ### Detecting Curve Text in the Wild: New Dataset and New Solution  
 [arXiv:1712.02170](http://arxiv.org/abs/1712.02170)  
 *Dec 6, 2017* - Yuliang Liu, Lianwen Jin, Shuaitao Zhang, Sheng Zhang  
@@ -74,6 +74,7 @@ CRNN
 [IEEE Trans. PAMI](http://ieeexplore.ieee.org/document/7801919/) [arXiv:1507.05717](http://arxiv.org/abs/1507.05717)  
 *Jul 21, 2015* - Baoguang Shi, Xiang Bai, Cong Yao
 FOTS  
+HoText (To appear)  
 
 # Object Detection
 ### Rich feature hierarchies for accurate object detection and semantic segmentation  
@@ -90,6 +91,9 @@ ICCV 2015 [arXiv:1504.08083](http://arxiv.org/abs/1504.08083) [Code](https://git
 ### Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks
 [NIPS 2015](http://papers.nips.cc/paper/5638-faster-r-cnn-towards-real-time-object-detection-with-region-proposal-networks.pdf) [arXiv:1506.01497](http://arxiv.org/abs/1506.01497) [Code-Matlab](https://github.com/shaoqingren/faster_rcnn) [Code-Python](https://github.com/rbgirshick/py-faster-rcnn)  
 *Jun 4, 2015* - Shaoqing Ren, Kaiming He, Ross Girshick, and Jian Sun  
+### PVANET: Deep but Lightweight Neural Networks for Real-time Object Detection
+[arXiv:1701.06659](http://arxiv.org/abs/1701.06659) [Code](https://github.com/sanghoon/pva-faster-rcnn)  
+*Aug 29, 2016* - Kye-Hyeon Kim, Sanghoon Hong, Byungseok Roh, Yeongjae Cheon, Minje Park  
 ### Mask R-CNN  
 [ICCV 2017 oral](http://kaiminghe.com/iccv17maskrcnn/maskrcnn_iccv2017_oral_kaiminghe.pdf) [arXiv:1703.06870](https://arxiv.org/abs/1703.06870) [Code/Model](https://github.com/facebookresearch/Detectron)  
 *Mar 20, 2017* - Kaiming He, Georgia Gkioxari, Piotr Dollár, and Ross Girshick  
@@ -101,4 +105,6 @@ DenseBox
 ### DSSD : Deconvolutional Single Shot Detector
 [arXiv:1701.06659](http://arxiv.org/abs/1701.06659)  
 *Jan 23, 2017* - Cheng-Yang Fu, Wei Liu, Ananth Ranga, Ambrish Tyagi, Alexander C. Berg  
+
+***
 
