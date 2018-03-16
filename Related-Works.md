@@ -6,17 +6,23 @@ This page collects related works on text detecting and recognition tasks. If you
 ### Text Detection and Recognition in Imagery: A Survey
 [IEEE Trans. PAMI](http://ieeexplore.ieee.org/document/6945320/)  
 *Nov 3, 2014* - Qixiang Ye, David Doermann  
-
+### Scene text detection and recognition: Recent advances and future trends
+Y. Zhu, C. Yao, and X. Bai, Frontiers of Computer Science, 2016  
+### Text localization and recognition in images and video
+S. Uchida, Handbook of Document Image Processing and Recognition, pages 843–883, 2014  
 # Detection
   
 ### Deep Features for Text Spotting
 ECCV 2014 [paper](https://www.robots.ox.ac.uk/~vgg/publications/2014/Jaderberg14/jaderberg14.pdf)   
 ### Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks  
 [arXiv:1506.01497](http://arxiv.org/abs/1506.01497)  
-*Jun 4,2015* - Shaoqing Ren, Kaiming He, Ross Girshick, Jian Sun  
+*Jun 4, 2015* - Shaoqing Ren, Kaiming He, Ross Girshick, Jian Sun  
+###  HyperNet: Towards Accurate Region Proposal Generation and Joint Object Detection
+CVPR 2016 [arXiv:1604.00600](http://arxiv.org/abs/1604.00600)  
+*Apr 3, 2016* -  Tao Kong, Anbang Yao, Yurong Chen, Fuchun Sun
 ### Detecting Text in Natural Image with Connectionist Text Proposal Network  
 ECCV 2016 [arXiv:1609.03605](http://arxiv.org/abs/1609.03605)  
-*Sep 12,2016* - Zhi Tian, Weilin Huang, Tong He, Pan He, Yu Qiao  
+*Sep 12, 2016* - Zhi Tian, Weilin Huang, Tong He, Pan He, Yu Qiao  
 ### TextBoxes: A Fast Text Detector with a Single Deep Neural Network  
 [arXiv:1611.06779](http://arxiv.org/abs/1611.06779)  
 *Nov 21, 2016* - Minghui Liao, Baoguang Shi, Xiang Bai, Xinggang Wang, Wenyu Liu  
@@ -91,6 +97,7 @@ YOLO
 YOLO9000  
 YOLOv2  
 SSD  
+DenseBox  
 ### DSSD : Deconvolutional Single Shot Detector
 [arXiv:1701.06659](http://arxiv.org/abs/1701.06659)  
 *Jan 23, 2017* - Cheng-Yang Fu, Wei Liu, Ananth Ranga, Ambrish Tyagi, Alexander C. Berg  
