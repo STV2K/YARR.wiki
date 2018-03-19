@@ -67,7 +67,8 @@ AAAI-2018 [arXiv:1801.01315](http://arxiv.org/abs/1801.01315)
 *Feb 27, 2018* - Pengyuan Lyu, Cong Yao, Wenhao Wu, Shuicheng Yan, Xiang Bai  
 
 # Recognition
-[arXiv:1507.05717v1](https://arxiv.org/abs/1507.05717v1)
+[arXiv:1507.05717v1]
+(https://arxiv.org/abs/1507.05717v1)
 *Jul 21, 2015* - Baoguang Shi, Xiang Bai, Cong Yao 
 ### An End-to-End Trainable Neural Network for Image-based Sequence Recognition and Its Application to Scene Text Recognition
 
