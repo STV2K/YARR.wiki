@@ -65,6 +65,9 @@ AAAI-2018 [arXiv:1801.01315](http://arxiv.org/abs/1801.01315)
 ### Multi-Oriented Scene Text Detection via Corner Localization and Region Segmentation  
 [arXiv:1802.08948](http://arxiv.org/abs/1802.08948)  
 *Feb 27, 2018* - Pengyuan Lyu, Cong Yao, Wenhao Wu, Shuicheng Yan, Xiang Bai  
+### Rotation-Sensitive Regression for Oriented Scene Text Detection  
+CVPR 2018 [arXiv:1803.05265](http://arxiv.org/abs/1803.05265)  
+*Mar 14, 2018* - Minghui Liao, Zhen Zhu, Baoguang Shi, Gui-song Xia, Xiang Bai  
 
 # Recognition
 [arXiv:1507.05717v1](https://arxiv.org/abs/1507.05717v1)  
