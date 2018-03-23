@@ -70,16 +70,14 @@ CVPR 2018 [arXiv:1803.05265](http://arxiv.org/abs/1803.05265)
 *Mar 14, 2018* - Minghui Liao, Zhen Zhu, Baoguang Shi, Gui-song Xia, Xiang Bai  
 
 # Recognition
-[arXiv:1507.05717v1](https://arxiv.org/abs/1507.05717v1)  
-*Jul 21, 2015* - Baoguang Shi, Xiang Bai, Cong Yao  
 ### An End-to-End Trainable Neural Network for Image-based Sequence Recognition and Its Application to Scene Text Recognition  
-### STAR-Net: a SpaTial attention residue network for scene text recognition  
-[BMVA Press](http://www.bmva.org/bmvc/2016/toc.html)[HKU](http://i.cs.hku.hk/~kykwong/publications/wliu_bmvc16.pdf)  
-*Sep 20, 2016* - Liu, W, Chen, C, Wong, KKY, Su, Z, Han, J  
-# End-to-end
-### An End-to-End Trainable Neural Network for Image-based Sequence Recognition and Its Application to Scene Text Recognition
 [IEEE Trans. PAMI](http://ieeexplore.ieee.org/document/7801919/) [arXiv:1507.05717](http://arxiv.org/abs/1507.05717)  
-*Jul 21, 2015* - Baoguang Shi, Xiang Bai, Cong Yao
+*Jul 21, 2015* - Baoguang Shi, Xiang Bai, Cong Yao  
+### STAR-Net: a SpaTial attention residue network for scene text recognition  
+[BMVA Press](http://www.bmva.org/bmvc/2016/toc.html) [HKU](http://i.cs.hku.hk/~kykwong/publications/wliu_bmvc16.pdf)  
+*Sep 20, 2016* - Liu W, Chen C, Wong KKY, Su Z, Han J  
+# End-to-end
+
 FOTS  
 HoText (To appear)  
 
