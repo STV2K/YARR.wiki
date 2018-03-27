@@ -77,8 +77,9 @@ CVPR 2018 [arXiv:1803.05265](http://arxiv.org/abs/1803.05265)
 [BMVA Press](http://www.bmva.org/bmvc/2016/toc.html) [HKU](http://i.cs.hku.hk/~kykwong/publications/wliu_bmvc16.pdf)  
 *Sep 20, 2016* - Liu W, Chen C, Wong KKY, Su Z, Han J  
 # End-to-end
-
-FOTS  
+Towards End-to-end Text Spotting with Convolutional Recurrent Neural Networks  [arXiv:1707.03985](https://arxiv.org/abs/1707.03985)
+FOTS, accepted by CVPR 2018    
+An end-to-end TextSpotter with Explicit Alignment and Attention, accepted by CVPR 2018
 HoText (To appear)  
 
 # Object Detection
@@ -104,7 +105,7 @@ ICCV 2015 [arXiv:1504.08083](http://arxiv.org/abs/1504.08083) [Code](https://git
 *Mar 20, 2017* - Kaiming He, Georgia Gkioxari, Piotr Dollár, and Ross Girshick  
 YOLO  
 YOLO9000  
-YOLOv2  
+YOLOv3   
 SSD  
 DenseBox  
 ### DSSD : Deconvolutional Single Shot Detector
