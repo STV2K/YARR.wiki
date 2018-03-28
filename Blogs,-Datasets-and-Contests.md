@@ -13,6 +13,6 @@ RCTW17
 MSRA-TD500  
 ### STV2k  
 [Paper](https://dl.acm.org/citation.cfm?id=3008270)  
-Please contact [Prof. Zhao](http://pami.xmu.edu.cn/~wlzhao) to request a copy.  
+Please contact [Prof. Zhao](http://pami.xmu.edu.cn/~wlzhao)([s...@gmail.com](http://www.google.com/recaptcha/mailhide/d?k=01_BfVyzXGuT5LvLsizWng-Q==&c=sExIMN8J-Y5lMZJH2jGIuDQ588bxn5wclkyieYkiQM4=)) to request a copy.  
 ### Tsinghua CTW  
-[arXiv:1803.00085](https://arxiv.org/abs/1803.00085) [Supplementary](https://ctwdataset.github.io/resource/downloads/ctw_supplementary.pdf) [dataset(*To release before Mar 18th approx.*)](https://ctwdataset.github.io/)    
+[arXiv:1803.00085](https://arxiv.org/abs/1803.00085) [Supplementary](https://ctwdataset.github.io/resource/downloads/ctw_supplementary.pdf) [Dataset](https://ctwdataset.github.io/)    
