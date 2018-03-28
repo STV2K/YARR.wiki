@@ -41,7 +41,7 @@ ECCV 2016 [arXiv:1609.03605](http://arxiv.org/abs/1609.03605)
 ### Arbitrary-Oriented Scene Text Detection via Rotation Proposals  
 [arXiv:1703.01086](http://arxiv.org/abs/1703.01086)  
 *Mar 25, 2017* - Jianqi Ma, Weiyuan Shao, Hao Ye, Li Wang, Hong Wang, Yingbin Zheng, Xiangyang Xue  
-### R2CNN: Rotational Region CNN for Orientation Robust Scene Text Detection  
+### R<sup>2</sup>CNN: Rotational Region CNN for Orientation Robust Scene Text Detection  
 [arXiv:1706.09579](http://arxiv.org/abs/1706.09579)  
 *June 30, 2017* - Yingying Jiang, Xiangyu Zhu, Xiaobing Wang, Shuli Yang, Wei Li, Hua Wang, Pei Fu and Zhenbo Luo  
 ### EAST: An Efficient and Accurate Scene Text Detector
@@ -77,10 +77,16 @@ CVPR 2018 [arXiv:1803.05265](http://arxiv.org/abs/1803.05265)
 [BMVA Press](http://www.bmva.org/bmvc/2016/toc.html) [HKU](http://i.cs.hku.hk/~kykwong/publications/wliu_bmvc16.pdf)  
 *Sep 20, 2016* - Liu W, Chen C, Wong KKY, Su Z, Han J  
 # End-to-end
-Towards End-to-end Text Spotting with Convolutional Recurrent Neural Networks  [arXiv:1707.03985](https://arxiv.org/abs/1707.03985)  
-FOTS, accepted by CVPR 2018    
-An end-to-end TextSpotter with Explicit Alignment and Attention, accepted by CVPR 2018  
-HoText (To appear)  
+### Towards End-to-end Text Spotting with Convolutional Recurrent Neural Networks  
+[arXiv:1707.03985](https://arxiv.org/abs/1707.03985)  
+*Jul 13, 2017* - Hui Li, Peng Wang, Chunhua Shen
+### FOTS: Fast Oriented Text Spotting with a Unified Network  
+CVPR 2018 [arXiv:1801.01671](https://arxiv.org/abs/1801.01671v2)  
+*Jan 5, 2018* - Xuebo Liu, Ding Liang, Shi Yan, Dagui Chen, Yu Qiao, Junjie Yan
+### An end-to-end TextSpotter with Explicit Alignment and Attention
+CVPR 2018 [arXiv:1803.03474](https://arxiv.org/abs/1803.03474) [Code](https://github.com/tonghe90/textspotter)  
+*Mar 9, 2018* - Tong He, Zhi Tian, Weilin Huang, Chunhua Shen, Yu Qiao, Changming Sun  
+HoText *(To appear)*  
 
 # Object Detection
 ### Rich feature hierarchies for accurate object detection and semantic segmentation  
