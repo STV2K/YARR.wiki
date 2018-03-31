@@ -7,9 +7,12 @@ This page collects related works on text detecting and recognition tasks. If you
 [IEEE Trans. PAMI](http://ieeexplore.ieee.org/document/6945320/)  
 *Nov 3, 2014* - Qixiang Ye, David Doermann  
 ### Scene text detection and recognition: Recent advances and future trends
-Y. Zhu, C. Yao, and X. Bai, Frontiers of Computer Science, 2016  
+[SpringerLink](https://link.springer.com/article/10.1007/s11704-015-4488-0)  
+*Jun 22, 2015* - Y. Zhu, C. Yao, and X. Bai - Frontiers of Computer Science (2016)  
 ### Text localization and recognition in images and video
-S. Uchida, Handbook of Document Image Processing and Recognition, pages 843–883, 2014  
+[SpringerLink](https://link.springer.com/referenceworkentry/10.1007/978-0-85729-859-1_28)  
+*Apr 30, 2014* - S. Uchida - Handbook of Document Image Processing and Recognition (2014)  
+
 # Detection
   
 ### Deep Features for Text Spotting
