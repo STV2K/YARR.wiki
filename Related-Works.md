@@ -35,9 +35,6 @@ ECCV 2016 [arXiv:1609.03605](http://arxiv.org/abs/1609.03605)
 ### Detecting Oriented Text in Natural Images by Linking Segments  
 [arXiv:1703.06520](http://arxiv.org/abs/1703.06520)  
 *Mar 9, 2017* - Baoguang Shi, Xiang Bai, Serge Belongie  
-### DropRegion Training of Inception Font Network for High-Performance Chinese Font Recognition  
-[arXiv:1703.05870](http://arxiv.org/abs/1703.05870)  
-*Mar 17, 2017* - Shuangping Huangm Zhuoyao Zhong, Lianwen Jin, Shuye Zhang, Haobin Wang  
 ### Deep Direct Regression for Multi-Oriented Scene Text Detection  
 [arXiv:1703.08289](http://arxiv.org/abs/1703.08289)  
 *Mar 24, 2017* - Wenhao He, Xu-Yao Zhang, Fei Yin, Cheng-Lin Liu  
@@ -79,6 +76,9 @@ CVPR 2018 [arXiv:1803.05265](http://arxiv.org/abs/1803.05265)
 ### STAR-Net: a SpaTial attention residue network for scene text recognition  
 [BMVA Press](http://www.bmva.org/bmvc/2016/toc.html) [HKU](http://i.cs.hku.hk/~kykwong/publications/wliu_bmvc16.pdf)  
 *Sep 20, 2016* - Liu W, Chen C, Wong KKY, Su Z, Han J  
+### DropRegion Training of Inception Font Network for High-Performance Chinese Font Recognition  
+[arXiv:1703.05870](http://arxiv.org/abs/1703.05870)  
+*Mar 17, 2017* - Shuangping Huangm Zhuoyao Zhong, Lianwen Jin, Shuye Zhang, Haobin Wang  
 # End-to-end
 ### Towards End-to-end Text Spotting with Convolutional Recurrent Neural Networks  
 [arXiv:1707.03985](https://arxiv.org/abs/1707.03985)  
@@ -87,7 +87,7 @@ CVPR 2018 [arXiv:1803.05265](http://arxiv.org/abs/1803.05265)
 CVPR 2018 [arXiv:1801.01671](https://arxiv.org/abs/1801.01671v2)  
 *Jan 5, 2018* - Xuebo Liu, Ding Liang, Shi Yan, Dagui Chen, Yu Qiao, Junjie Yan
 ### An end-to-end TextSpotter with Explicit Alignment and Attention
-CVPR 2018 [arXiv:1803.03474](https://arxiv.org/abs/1803.03474) [Code](https://github.com/tonghe90/textspotter)  
+CVPR 2018 [arXiv:1803.03474](https://arxiv.org/abs/1803.03474) [Code (Test Only)](https://github.com/tonghe90/textspotter)  
 *Mar 9, 2018* - Tong He, Zhi Tian, Weilin Huang, Chunhua Shen, Yu Qiao, Changming Sun  
 HoText *(To appear)*  
 
