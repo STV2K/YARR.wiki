@@ -29,6 +29,9 @@ ECCV 2016 [arXiv:1609.03605](http://arxiv.org/abs/1609.03605)
 ### TextBoxes: A Fast Text Detector with a Single Deep Neural Network  
 [arXiv:1611.06779](http://arxiv.org/abs/1611.06779)  
 *Nov 21, 2016* - Minghui Liao, Baoguang Shi, Xiang Bai, Xinggang Wang, Wenyu Liu  
+### Feature Pyramid Networks for Object Detection  
+[arxiv:1612.03144](https://arxiv.org/abs/1612.03144)  
+*Dec 9, 2016* - Tsung-Yi Lin, Piotr Dollár, Ross Girshick, Kaiming He, Bharath Hariharan, Serge Belongie  
 ### Deep Matching Prior Network: Toward Tighter Multi-oriented Text Detection  
 [arXiv:1703.01425](http://arxiv.org/abs/1703.01425)  
 *Mar 4, 2017* - Yuliang Liu, Lianwen Jin  
